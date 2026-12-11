@@ -9,5 +9,38 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-233447-AF85-StronglyConvexSetsPreserveFiniteProducts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For any finite family of join hyperlattices $(L_i)_{i\\in E}$, give $L=\\prod_{i\\in E}L_i$ its coordinatewise operations. The meet is taken coordinatewise, and the hyperjoin of $x$ and $y$ is the product $\\prod_{i\\in E}J_i(x_i,y_i)$ of the coordinate hyperjoins. The empty family is allowed and has a one-element product.\n\nWrite $\\mathrm{SC}(M)$ for the strongly convex sets of a join hyperlattice $M$. Is the canonical map\n$$\n\\prod_{i\\in E}\\mathrm{SC}(L_i)\\longrightarrow\\mathrm{SC}(L),\n\\qquad (S_i)_{i\\in E}\\longmapsto\\prod_{i\\in E}S_i\n$$\nan order isomorphism, with inverse given by coordinate projections? This asks whether each product of strongly convex sets is strongly convex, whether every strongly convex set of the product is the product of its strongly convex projections, and whether the comparison preserves and reflects the order. Determine under what structural conditions on the factors this holds, including whether the join-hyperlattice axioms alone suffice.",
+          "title": "Do strongly convex sets preserve finite products of join hyperlattices?",
+          "value": "A finite-product law determines when the strongly convex sets and their order on a product are recovered from the strongly convex sets of the factors."
+        },
+        "zh": {
+          "statement": "任取并超格的有限族 $(L_i)_{i\\in E}$，在直积 $L=\\prod_{i\\in E}L_i$ 上逐坐标定义交，并令 $x$ 与 $y$ 的超并为各坐标超并的直积 $\\prod_{i\\in E}J_i(x_i,y_i)$。允许空指标族，此时直积为单元素并超格。\n\n记并超格 $M$ 的强凸集族为 $\\mathrm{SC}(M)$。典范映射\n$$\n\\prod_{i\\in E}\\mathrm{SC}(L_i)\\longrightarrow\\mathrm{SC}(L),\n\\qquad (S_i)_{i\\in E}\\longmapsto\\prod_{i\\in E}S_i\n$$\n是否为序同构，且其逆映射由各坐标投影给出？也就是说，各因子的强凸集之积是否为强凸集，直积中的每个强凸集是否等于其各个强凸投影之积，以及这一对应是否保持并反映序？求使这一性质成立的因子结构条件，并判断并超格公理本身是否已经充分。",
+          "title": "强凸集算子是否保持并超格的有限直积？",
+          "value": "有限直积保持律决定何时能从各因子的强凸集及其序恢复直积的强凸集与相应的序。"
+        }
+      },
+      "source": {
+        "authors": [
+          "N Aishwarya Nayak",
+          "Bhargava K",
+          "Pallavi Panjarike",
+          "Kuncham Syam Prasad",
+          "Tapatee Sahoo",
+          "Harikrishnan Panackal"
+        ],
+        "locator": "Section Five, conclusion on printed page twenty, immediately after the Birkhoff lattice conjecture. The definition of strong convexity and its order are in Section Four on printed pages nineteen and twenty. The join hyperlattice, hyperideal and type-three hyperfilter are defined on printed page three.",
+        "path": "README.md",
+        "prior_credit": "The six authors of the preprint introduced strong convexity and posed the finite-product question in their conclusion.",
+        "revision": "775cc1be3d0126ed5582ce26b772a1980034122e",
+        "sha256": "05c6c8bf74ea911d1b40c767005cb1bb345847b2be1f6651fc08eddd38bd55c2"
+      },
+      "state": "preparing",
+      "target_digest": "e8ce63da269be2d5f17c33832d6df25f69e8d1957dd265f89ec07cf9f032f392"
+    }
+  }
 }
