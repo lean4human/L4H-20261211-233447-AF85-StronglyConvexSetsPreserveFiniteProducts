@@ -24,6 +24,30 @@
           "value": "有限直积保持律决定何时能从各因子的强凸集及其序恢复直积的强凸集与相应的序。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty index family gives a singleton product and exactly one strongly convex subset. A family with one factor uses the coordinate identification with that factor.",
+        "correspondence": {
+          "conclusion": "The family to product comparison and coordinate projections are inverse on the strongly convex sets. Comparing two products in the induced order is equivalent to comparing their factors coordinatewise.",
+          "correspondence": "The manuscript specifies the comparison left implicit in the paper by using coordinatewise operations, and interprets preservation via the strongly convex set order used in Section Four.",
+          "definitions": "Use the operation laws and closures on printed page three, strong convexity on printed page nineteen, and the induced ideal and filter order discussed in Sections Three and Four.",
+          "hypotheses": "The carrier of each factor is nonempty and satisfies the join hyperlattice axioms. Every finite index set is permitted, with factor carriers represented in the base universe of Lean.",
+          "reviewer": "site-review-J6ImSXJwuWz1jh3nPOJaApJlGTE2R059PMQ4cuuNZdA",
+          "scope": "The frozen proposition isolates the universal sufficiency of the join hyperlattice axioms. The original question also asks for structural conditions, for which a proof of this proposition would make the base axioms sufficient.",
+          "source_statement": "In the conclusion on printed page twenty, after posing the Birkhoff lattice conjecture, the authors separately ask whether the strongly convex set operator preserves finite products and under which structural conditions."
+        },
+        "dependencies": "The target imports Mathlib and defines all problem predicates locally. The literature anchors are the source operation laws, closures, strong convexity, generated objects and the order used for them.",
+        "domains": "The finite index type enumerates an arbitrary finite set. A family may be heterogeneous and its carriers can be infinite. The subsets are taken in the corresponding carriers or their dependent product.",
+        "evidence": {
+          "audit_sha256": "23965f59df498607788019940c91986c09f3686cb5036ef7ed8bf9ce502ae79f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4d9a7be076c713468560f7c6794bf5ed9e0aa883aa736baedfb760d1f3d57965"
+        },
+        "nonvacuity": "Singleton carriers with the unique meet and singleton hyperjoin provide families at every finite size. The entire carrier of each join hyperlattice is both a hyperideal and a third type hyperfilter.",
+        "preparer": "site-publication-775cc1be3d0126ed5582ce26b772a1980034122e",
+        "reviewer": "site-review-J6ImSXJwuWz1jh3nPOJaApJlGTE2R059PMQ4cuuNZdA",
+        "source_sha256": "05c6c8bf74ea911d1b40c767005cb1bb345847b2be1f6651fc08eddd38bd55c2",
+        "target_digest": "e8ce63da269be2d5f17c33832d6df25f69e8d1957dd265f89ec07cf9f032f392"
+      },
       "source": {
         "authors": [
           "N Aishwarya Nayak",
@@ -39,7 +63,7 @@
         "revision": "775cc1be3d0126ed5582ce26b772a1980034122e",
         "sha256": "05c6c8bf74ea911d1b40c767005cb1bb345847b2be1f6651fc08eddd38bd55c2"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e8ce63da269be2d5f17c33832d6df25f69e8d1957dd265f89ec07cf9f032f392"
     }
   }

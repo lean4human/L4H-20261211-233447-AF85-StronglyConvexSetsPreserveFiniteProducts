@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The operations and axioms apply to singleton carriers as well as infinite carriers. Every factor in a nonempty index family satisfies them separately.",
+      "clause": "join-hyperlattice",
+      "conclusion": "The first absorption has a witness in the hyperjoin whose meet with the left input is that input. The second asserts membership of the left input in the specified hyperjoin.",
+      "definitions": "The set extension collects the hyperjoin values for all pairs from the two sets. A singleton supplies the point argument in the associativity law.",
+      "dependencies": "Lean spells out the binary operations and their extension with Mathlib sets. The hyperjoin associativity equality is written with its sides exchanged.",
+      "hypotheses": "Meet is associative, commutative and idempotent. Hyperjoin is commutative, nonempty valued and contains each point in that point’s diagonal value.",
+      "nonvacuity": "A one point carrier with constant meet and singleton hyperjoin meets the requirements in Definition One point Two.",
+      "quantifiers": "The carrier is nonempty. The diagonal axioms range over all points and the operation laws range over all pairs or triples as appropriate.",
+      "scope_and_credit": "The operation laws come from Definitions One point One and One point Two as quoted in the preprint. The stronger membership implication is a separate condition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty subset is excluded by nonemptiness and the full nonempty carrier satisfies both closures.",
+      "clause": "hyperideal",
+      "conclusion": "An element below an ideal member stays in the ideal, as expressed by the implication from membership and the meet equality.",
+      "definitions": "The lower relation compares a point to a member by the equality of their meet to the point, in the order determined by the meet.",
+      "dependencies": "The lower set and hyperjoin closures use the same meet and hyperjoin as the ambient operation laws.",
+      "hypotheses": "An ideal must be nonempty and contain the full hyperjoin whenever the two inputs belong to the ideal.",
+      "nonvacuity": "The full carrier supplies a hyperideal in each join hyperlattice and a containing ideal for every set used in the order.",
+      "quantifiers": "Closure under hyperjoin is universal over two members, and lower closure compares each carrier point to any member of the ideal.",
+      "scope_and_credit": "The definition follows the paragraph after Definition One point Three on printed page three and uses the meet order for arbitrary join hyperlattices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A valid filter on a one point carrier is the full carrier. The nonempty condition excludes the empty filter on every carrier.",
+      "clause": "type-three-hyperfilter",
+      "conclusion": "Lean uses set inclusion for the whole hyperjoin output, and the arbitrary second input carries no membership restriction.",
+      "definitions": "The paper’s third filter type is the nonempty meet closed subset whose hyperjoin with any carrier element stays inside whenever the first input is a member.",
+      "dependencies": "This predicate uses the ambient meet and hyperjoin and has the same closure tests as the type three definition on printed page three.",
+      "hypotheses": "The filter is nonempty, closed under meet and absorbs the whole hyperjoin with a member as one operand.",
+      "nonvacuity": "The whole nonempty carrier is a filter of this type and contains every set in the generating construction.",
+      "quantifiers": "For meet closure both inputs lie in the filter. For hyperjoin absorption the first lies in the filter and the second ranges over the entire carrier.",
+      "scope_and_credit": "The preprint uses this filter type in Definition Four point One to define strongly convex sets in an arbitrary join hyperlattice.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A pair with empty intersection contributes no strongly convex set. The whole carrier gives a nonempty intersection on every permitted factor.",
+      "clause": "strong-convexity",
+      "conclusion": "The Lean equality fixes the entire strongly convex set as the intersection, including both containment directions.",
+      "definitions": "Strong convexity means the tested subset is nonempty and equal to the intersection of a hyperideal with a third type hyperfilter.",
+      "dependencies": "The definition refers directly to the two preceding predicates. Proposition Four point Three identifies the witnesses with the generated ideal and filter.",
+      "hypotheses": "The ideal witness satisfies lower closure and hyperjoin closure, and the filter witness satisfies meet closure and full hyperjoin absorption.",
+      "nonvacuity": "Taking the full carrier as each witness gives at least one strongly convex set in a join hyperlattice.",
+      "quantifiers": "Every tested subset has its own existentially quantified ideal and filter witnesses, both drawn from the same carrier.",
+      "scope_and_credit": "Definition Four point One introduces strongly convex sets for arbitrary join hyperlattices. The later results on all convex subhyperlattices have additional context.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For equal sets both universal implications are immediate. On a singleton product the unique strongly convex set compares with itself.",
+      "clause": "induced-order",
+      "conclusion": "The ideal of the left set is included in the ideal of the right and the filter of the right is included in the filter of the left.",
+      "definitions": "Intersections of the respective supersets define generated objects. Requiring containment in every such superset expresses containment in the generating intersection.",
+      "dependencies": "The direction comes from Proposition Three point Two and the order reused in Section Four. Proposition Four point Three gives the unique representation on strongly convex sets.",
+      "hypotheses": "All compared sets in the product law are strongly convex and hence nonempty. The full carrier belongs to each collection of supersets.",
+      "nonvacuity": "The quantified supersets include the full carrier. Their intersections contain the relevant nonempty generating set and retain the stated closure laws.",
+      "quantifiers": "The first quantifier ranges over all ideals containing the right set. The second ranges over all third type filters containing the left set.",
+      "scope_and_credit": "The source relation is the inclusion order on generated ideals together with reverse inclusion on generated third type filters. The target applies it to strongly convex sets.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The index type is empty at zero, giving one tuple. A one factor family identifies the product with its single carrier.",
+      "clause": "finite-coordinate-product",
+      "conclusion": "The comparison takes a family of subsets to the set of tuples lying in them at every coordinate. Projections are images under coordinate evaluation.",
+      "definitions": "The product is the type of dependent coordinate tuples. Its meet acts pointwise and its hyperjoin consists of tuples of coordinate outputs.",
+      "dependencies": "A finite index set may be enumerated by a finite type of the same cardinality. The product of nonempty coordinate outputs is nonempty by choice.",
+      "hypotheses": "Every factor satisfies the join hyperlattice axioms. The factor carriers can differ and can be infinite.",
+      "nonvacuity": "An empty index set is allowed, and singleton factors give examples for every finite index size.",
+      "quantifiers": "Lean quantifies over all natural numbers, over a family of carriers indexed by the corresponding finite type, and over both operations at every index.",
+      "scope_and_credit": "The concluding finite product question belongs to the six paper authors. The manuscript explicitly chooses the standard coordinate operations and comparison for this question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In the empty family there are no projections to test. A nonempty subset of the singleton product is the full product.",
+      "clause": "strong-convex-product-projects",
+      "conclusion": "All projections are strongly convex in their factors, and the product of those projections is equal to the given strongly convex subset.",
+      "definitions": "Projection means the image under coordinate evaluation. The product of projections is the set of tuples satisfying all projected membership tests.",
+      "dependencies": "This clause uses the product operations, the strong convexity predicate and both comparison maps introduced earlier in the same target.",
+      "hypotheses": "The general factor axioms hold and the tested product subset is strongly convex, so it has a nonempty ideal and filter intersection.",
+      "nonvacuity": "The full carrier of the product is a strongly convex set and supplies an example to which the universal implication applies.",
+      "quantifiers": "Every strongly convex subset of the product is considered, and each coordinate projection of that subset is tested.",
+      "scope_and_credit": "The projection direction makes the finite product question precise. It concerns strongly convex sets in a product of carriers.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For no factors the family condition is vacuous and the unique box is the full singleton carrier. With one factor the maps reduce to the coordinate identification.",
+      "clause": "factor-sets-give-strong-convex-product",
+      "conclusion": "The box is strongly convex in the product and its family of projections equals the initial family of strongly convex sets.",
+      "definitions": "The box is the set of coordinate tuples taking values in the prescribed subsets, and projections are the corresponding coordinate images.",
+      "dependencies": "The nonemptiness built into strong convexity makes it possible to fill coordinates when comparing the box with its projections.",
+      "hypotheses": "Each component subset is strongly convex and therefore nonempty. The ambient operations satisfy the join hyperlattice axioms in each factor.",
+      "nonvacuity": "Taking the full carrier in each factor gives an admissible family, including the unique family for the empty index type.",
+      "quantifiers": "The quantifier covers any family of subsets with the strong convexity condition at every index.",
+      "scope_and_credit": "The direction from a family to its product is the map spelled out in the manuscript for the authors’ finite product question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty family makes the coordinate comparison vacuous. Its box is the unique strongly convex subset of the one point product.",
+      "clause": "comparison-preserves-and-reflects-order",
+      "conclusion": "The implication to the coordinate comparisons reflects order. The reverse implication preserves order under the map sending the families to their boxes.",
+      "definitions": "Both sides use the induced order from generated ideals and third type filters. The product of the factor orders compares all coordinates.",
+      "dependencies": "The order equivalence combined with the two inverse equalities gives an order isomorphism between the collections in the canonical comparison.",
+      "hypotheses": "Both input families are strongly convex at every index, and the join hyperlattice axioms apply to all ambient factors.",
+      "nonvacuity": "The two families can each be the family of full carriers, so strongly convex input families exist at every permitted index size.",
+      "quantifiers": "The order equivalence ranges over two arbitrary strongly convex families and tests the factor comparison at every coordinate.",
+      "scope_and_credit": "The order is the one used for strongly convex sets in Section Four. The last clause gives the ordered reading of preservation in the conclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero factors and arbitrary finite sizes are included. The Lean type universe is fixed for all factor carriers.",
+      "clause": "sufficiency-of-the-axioms",
+      "conclusion": "A proof would establish that the bare axioms suffice. A refutation would settle that universal sufficiency question and leave any finer classification open.",
+      "definitions": "The preservation property is the canonical order isomorphism embodied in the two inverse assertions and the order equivalence.",
+      "dependencies": "The proposition combines the inverse and order statements in one conjunction under the universal factor quantifiers.",
+      "hypotheses": "The sole structural hypothesis on each factor is that it is a join hyperlattice. The comparison uses coordinatewise operations and the induced order.",
+      "nonvacuity": "The class of eligible families contains the empty family and the family of singleton join hyperlattices of any finite size.",
+      "quantifiers": "The frozen proposition asks whether the three conclusions hold for every finite family of factors satisfying the common axioms.",
+      "scope_and_credit": "The frozen proposition captures the universal sufficiency question within the authors’ request for structural conditions on preservation.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4d9a7be076c713468560f7c6794bf5ed9e0aa883aa736baedfb760d1f3d57965",
+  "repository": "lean4human/L4H-20261211-233447-AF85-StronglyConvexSetsPreserveFiniteProducts",
+  "reviewer_operation": "site-review-J6ImSXJwuWz1jh3nPOJaApJlGTE2R059PMQ4cuuNZdA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The proposed passage is the dedicated finite product question in Section Five on printed page twenty. The frozen manuscript specifies the coordinate comparison and the induced order, and the target checks arbitrary finite families with both inverse assertions and the order equivalence. The operation laws, ideal and filter closures, strong convexity and generated order follow the cited definitions and propositions. The manuscript retains the question about structural conditions, and the frozen target isolates the question of whether the base axioms suffice. An affirmative result settles sufficiency for every eligible family. A negative result settles universal sufficiency and leaves a finer classification open. The preceding Birkhoff lattice conjecture and the following investigation of homomorphisms and congruences have their own source wording and scope.",
+  "source_digest": "05c6c8bf74ea911d1b40c767005cb1bb345847b2be1f6651fc08eddd38bd55c2",
+  "target_id": "proposition"
+}
